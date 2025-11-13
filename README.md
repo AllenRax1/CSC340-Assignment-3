@@ -214,6 +214,9 @@ Delete an existing Reptile.
 ]
 ```
 
-### Video Link
+### Video Link to original Assignemnt 3
 https://uncg-my.sharepoint.com/:v:/r/personal/aeorozcolop_uncg_edu/Documents/Assignment-3%20Video.mov?csf=1&web=1&e=fNmOHB
 test of the new branch
+
+### New Video Link to MVC App Video!
+https://uncg-my.sharepoint.com/:v:/g/personal/aeorozcolop_uncg_edu/IQAStxvfR00yTLn6ka-9LtSiAZioT7vbjW87NxfCHJgl1mI?e=ktBvDs

@@ -1,0 +1,127 @@
+body {
+    background-color: #efefef;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    padding-top: 30px;
+}
+
+h4 {
+    text-align: center;
+
+
+}
+
+#nav-bar {
+    background-color: black;
+    color: white;
+    border: 2px solid black;
+    margin: -8px;
+    text-align: left;
+    align-items: center;
+
+}
+
+.nav-item {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-decoration: none;
+    color: white;
+    margin: .5em;
+    align-items: right;
+    justify-content: right;
+}
+
+.nav-title {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: larger;
+    text-decoration: none;
+    color: white;
+    margin: .5em;
+    align-items: right;
+    justify-content: right;
+    font-weight: bold;
+}
+
+.search-bar {
+    width: 300px;
+    margin: 0px auto;
+    display: block;
+    padding:8px;
+    text-align: center;
+}
+.add-button{
+    text-decoration: none;
+    width:150px;
+    margin:0px auto;
+    display:block;
+    text-align:center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    border:2px solid #0464ec;
+    background-color: #0464ec;
+    color: white;
+    padding:5px;
+    border-radius: 5px;
+
+}
+
+.gallery{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    max-width:100%;
+    height:2500px;
+    margin: 10px;
+    border: 10px, solid, black;
+    padding:20px;
+    background-color: antiquewhite;
+}
+
+.gallery-details{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    max-width:100%;
+    height:2500px;
+    margin: 10px;
+    border: 10px, solid, black;
+    padding:20px;
+    background-color: antiquewhite;
+}
+
+
+#box{
+    padding:10px;
+    margin-top: 50px;
+    margin-left: 5px;
+    margin-right: 600px;
+    margin-bottom: -20px;
+    border: 2px, solid, black;
+}
+
+.details-button{
+    background-color:#0464ec;
+    color: white;
+    text-decoration: none;
+    border:2px, solid, #0464ec;
+    border-radius:10px;
+    padding:7px;
+}
+
+img{
+    width: 250px;
+    height:175px;
+}
+
+form{
+    text-align: center;
+    padding:5px;
+    display:block;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+#text-box{
+    font-size:x-large;
+}

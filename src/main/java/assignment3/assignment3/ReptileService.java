@@ -79,7 +79,18 @@ public class ReptileService {
    * @param reptile The updated reptile information
    */
   public Reptile updateReptile(Long reptileId, Reptile reptile) {
-    return reptileRepository.save(reptile);
+
+    Reptile existing = reptileRepository.findById(reptileId).orElse(null);
+    if (existing == null) {
+      return null;
+    }
+
+    existing.setName(reptile.getName());
+    existing.setSpecies(reptile.getSpecies());
+    existing.setAge(reptile.getAge());
+    existing.setDescription(reptile.getDescription());
+
+    return reptileRepository.save(existing);
   }
 
   /**
